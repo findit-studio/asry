@@ -154,7 +154,7 @@ ort = { version = "=2.0.0-rc.13", optional = true, default-features = false, fea
 # combo that first introduces a C compiler to the build.
 # `.github/workflows/ci.yml` turns on this distinction; keep the two in
 # sync.
-tokenizers = { version = "0.23", optional = true, default-features = false, features = ["onig"] }
+tokenizers = { version = "1.0", optional = true, default-features = false, features = ["onig"] }
 
 # Optional features (Plan A scope only).
 serde           = { version = "1", optional = true, default-features = false, features = ["derive", "alloc"] }
