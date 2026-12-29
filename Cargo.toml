@@ -84,7 +84,7 @@ parity-dump-emission = ["alignment"]
 mediatime = "0.4"
 smol_str  = "0.3"
 thiserror = "2"
-smallvec  = "1"
+smallvec  = "2"
 # unicode-script: per-character Unicode `Script` property lookup,
 # used by the script-dispatch pass to split mixed-script Whisper
 # segments into language-tagged runs. Pure-Rust, no_std-compatible
